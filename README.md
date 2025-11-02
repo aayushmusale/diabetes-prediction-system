@@ -303,22 +303,3 @@ print(f"Probability: {probability[0]}")
 **Author:** Aayush Musale  
 **Version:** 1.0.0  
 **Date:** October 29, 2025  
-
-## 📄 License
-
-This project is created for educational purposes as part of academic coursework.
-
-## 🙏 Acknowledgments
-
-- **Dataset:** UCI Machine Learning Repository - Pima Indians Diabetes Database
-- **ML Framework:** scikit-learn development team
-- **Web Framework:** Streamlit team
-- **Visualization:** Plotly, Matplotlib, and Seaborn contributors
-
-## 📧 Contact
-
-For questions or feedback about this project, please reach out through appropriate academic channels.
-
----
-
-**Built with ❤️ using Python, Scikit-learn, and Streamlit**
