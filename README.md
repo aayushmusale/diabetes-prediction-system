@@ -300,9 +300,6 @@ print(f"Probability: {probability[0]}")
 
 ## 🎓 Academic Information
 
-**Project:** Diabetes Prediction System  
-**Course:** Project Development Lab (PDL)  
-**Year:** 3rd Year Engineering  
 **Author:** Aayush Musale  
 **Version:** 1.0.0  
 **Date:** October 29, 2025  
